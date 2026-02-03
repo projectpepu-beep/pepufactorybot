@@ -1,0 +1,13 @@
+{
+  "name": "pepufactory-rewards-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot for PepuFactory batch sell rewards",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.64.0",
+    "ethers": "^5.7.2"
+  }
+}
